@@ -1,0 +1,59 @@
+.gemini-plugin/plugin.json
+  s_a90d1c7d08d1df::t_d8b9c82a9ecc79 1-39
+.mcp.json
+  s_a90d1c7d08d1df::t_46b9b95d47ea10 1-8
+CHANGELOG.md
+  s_a90d1c7d08d1df::t_d62e3d6579e662 1-5
+LICENSE.txt
+  s_a90d1c7d08d1df::t_3e205a2eeebf7d 1
+README.md
+  s_a90d1c7d08d1df::t_900c828e2f23f5 1-58
+skills/common-room-account-research/SKILL.md
+  s_a90d1c7d08d1df::t_f15df469311291 1-121
+skills/common-room-account-research/references/signals-guide.md
+  s_a90d1c7d08d1df::t_91ba7ae9f43ea6 1-52
+skills/common-room-call-prep/SKILL.md
+  s_a90d1c7d08d1df::t_a5b7adc4a91771 1-128
+skills/common-room-call-prep/references/call-types-guide.md
+  s_a90d1c7d08d1df::t_1c72f1f3677906 1-55
+skills/common-room-compose-outreach/SKILL.md
+  s_a90d1c7d08d1df::t_ca227ad6813eb6 1-117
+skills/common-room-compose-outreach/references/outreach-formats-guide.md
+  s_a90d1c7d08d1df::t_5e1afd280568b1 1-67
+skills/common-room-contact-actions/SKILL.md
+  s_a90d1c7d08d1df::t_c3f31b1a33a7d4 1-111
+skills/common-room-contact-research/SKILL.md
+  s_a90d1c7d08d1df::t_264faa4856b602 1-124
+skills/common-room-contact-research/references/contact-signals-guide.md
+  s_a90d1c7d08d1df::t_c2a0538ae453fe 1-48
+skills/common-room-manager-report/SKILL.md
+  s_a90d1c7d08d1df::t_933d2ed3bfbb08 1-100
+skills/common-room-prospect/SKILL.md
+  s_a90d1c7d08d1df::t_60acfb05d3f410 1-95
+skills/common-room-prospect/references/prospect-guide.md
+  s_a90d1c7d08d1df::t_3adac118128e75 1-35
+skills/common-room-roi-attribution/SKILL.md
+  s_a90d1c7d08d1df::t_9dcd3f54f56075 1-106
+skills/common-room-watchlist/SKILL.md
+  s_a90d1c7d08d1df::t_0511b387bf320a 1-85
+skills/common-room-weekly-prep-brief/SKILL.md
+  s_a90d1c7d08d1df::t_48dd730f9461eb 1-83
+skills/common-room-weekly-prep-brief/references/briefing-guide.md
+  s_a90d1c7d08d1df::t_21f71511d84e95 1-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "a5f2bd6fe8788e6fede5100cefe938324a8386e8",
+  "prompts": {},
+  "sessions": {
+    "s_a90d1c7d08d1df": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "edfd18ca-5932-4af8-8094-2693974d3b46",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Kirill <kirill@commonroom.io>"
+    }
+  }
+}

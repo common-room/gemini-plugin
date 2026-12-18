@@ -1,0 +1,39 @@
+{
+  "name": "common-room",
+  "displayName": "Common Room",
+  "version": "1.0.0",
+  "description": "Embed complete buyer intelligence in your agent, and act on it. Research accounts and contacts, surface buying signals, and browse activity history - all through natural language. Build prospect lists of net-new companies by industry, size, tech stack, or location. Filter and sort contacts by segment, role, lead score, or website visits. Enroll contacts in sequences or campaigns, add them to call lists, or export them to your CRM, then check the result for every contact. Report on your team's activity and tie it to pipeline. Every result is grounded in your CRM fields, scores, enrichment, and signals. Outreach and CRM actions run only after a workspace admin allows them, and the agent asks before each one.",
+  "author": {
+    "name": "Common Room",
+    "email": "support@commonroom.io",
+    "url": "https://www.commonroom.io"
+  },
+  "repository": "https://github.com/common-room/gemini-plugin",
+  "homepage": "https://www.commonroom.io/docs/using-common-room/mcp-server/",
+  "license": "Apache-2.0",
+  "keywords": [
+    "common-room",
+    "sales",
+    "gtm",
+    "account-research",
+    "prospecting",
+    "outreach",
+    "sequences",
+    "champions",
+    "analytics",
+    "attribution"
+  ],
+  "skills": [
+    "./skills/common-room-account-research/SKILL.md",
+    "./skills/common-room-contact-research/SKILL.md",
+    "./skills/common-room-call-prep/SKILL.md",
+    "./skills/common-room-compose-outreach/SKILL.md",
+    "./skills/common-room-prospect/SKILL.md",
+    "./skills/common-room-watchlist/SKILL.md",
+    "./skills/common-room-contact-actions/SKILL.md",
+    "./skills/common-room-manager-report/SKILL.md",
+    "./skills/common-room-roi-attribution/SKILL.md",
+    "./skills/common-room-weekly-prep-brief/SKILL.md"
+  ],
+  "mcpServers": "./.mcp.json"
+}
